@@ -1,5 +1,5 @@
 <?xml version="1.0"?>
-<nomenclatures xmlns="http://www.ekylibre.org/XML/2013/nomenclatures" version="20231011132201">
+<nomenclatures xmlns="http://www.ekylibre.org/XML/2013/nomenclatures" version="20240328152201">
   <nomenclature name="abilities" translateable="true">
     <properties>
       <property name="parameters" type="choice_list" choices="variety, issue_nature"/>
@@ -124,6 +124,7 @@
       <item name="adult_reproductor_animals_inventory_variations" fr_pcga="7121" fr_pcg82="7121" fr_pcg2019="713551" fr_pcg2023="713551" fr_pcga2023="713551"/>
       <item name="advance_noticed_charges_accounts" fr_pcg82="486" fr_pcga="486" fr_pcg2019="486" fr_pcg2023="486" fr_pcga2023="486"/>
       <item name="advance_noticed_products_accounts" fr_pcg82="487" fr_pcga="487" fr_pcg2019="487" fr_pcg2023="487" fr_pcga2023="487"/>
+      <item name="advance_vat_payment_taxes" fr_pcg2019="44581" fr_pcg82="44581" fr_pcga="44581" pt_snc="NONE" fr_pcg2023="44581" fr_pcga2023="44581"/>
       <item name="advertisement_expenses" fr_pcg82="6231" fr_pcga="6231" fr_pcg2019="6231" fr_pcg2023="6231" fr_pcga2023="6231"/>
       <item name="advertising_expenses" fr_pcg82="623" fr_pcga="623" fr_pcg2019="623" fr_pcg2023="623" fr_pcga2023="623"/>
       <item name="agricultural_disasters_compensations" fr_pcga="743" fr_pcg82="743" fr_pcg2019="797" fr_pcg2023="797" fr_pcga2023="797"/>
@@ -558,6 +559,7 @@
       <item name="redeemable_land_parcel_construction_assets" fr_pcga="2121" fr_pcg82="2121" fr_pcg2019="2121" fr_pcg2023="2121" fr_pcga2023="2121"/>
       <item name="reductions" fr_pcga="765" fr_pcg82="765" fr_pcg2019="765" fr_pcg2023="765" fr_pcga2023="765"/>
       <item name="reevaluation_gaps" fr_pcg82="105" fr_pcga="105" fr_pcg2019="105" fr_pcg2023="105" fr_pcga2023="105"/>
+      <item name="refund_request_vat_payment_taxes" fr_pcg2019="44583" fr_pcg82="44583" fr_pcga="44583" pt_snc="NONE" fr_pcg2023="44583" fr_pcga2023="44583"/>
       <item name="regularisation_accounts" fr_pcg82="48" fr_pcga="48" fr_pcg2019="48" fr_pcg2023="48" fr_pcga2023="48"/>
       <item name="rent_expenses" fr_pcg82="613" fr_pcga="613" fr_pcg2019="613" fr_pcg2023="613" fr_pcga2023="613"/>
       <item name="repayment_bonus_bond" fr_pcg2019="NONE" fr_pcg82="NONE" fr_pcga="NONE" pt_snc="NONE" fr_pcg2023="169" fr_pcga2023="169"/>
