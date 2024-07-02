@@ -1,5 +1,5 @@
 <?xml version="1.0"?>
-<nomenclatures xmlns="http://www.ekylibre.org/XML/2013/nomenclatures" version="20240328152201">
+<nomenclatures xmlns="http://www.ekylibre.org/XML/2013/nomenclatures" version="20240702141242">
   <nomenclature name="abilities" translateable="true">
     <properties>
       <property name="parameters" type="choice_list" choices="variety, issue_nature"/>
@@ -2271,10 +2271,12 @@
       <item name="charentes_alliance_extranet_username"/>
       <item name="cooperative_cartodb_account"/>
       <item name="cooperative_cartodb_key"/>
+      <item name="groq_api_key"/>
       <item name="husbandry_owner_number"/>
       <item name="idele_login"/>
       <item name="idele_password" password="true"/>
       <item name="lilco_labratory_code"/>
+      <item name="mistral_api_key"/>
       <item name="msa_username"/>
       <item name="openweathermap_api_key"/>
       <item name="pacage_number"/>
@@ -2806,8 +2808,10 @@
       <item name="cartodb" nature="administering" url="https://cartodb.com" approach="human" identifiers="cartodb_login, password"/>
       <item name="charentes_alliance_extranet" nature="administering" url="http://www.charentes-alliance.fr/HP/HomePage.aspx" approach="human" identifiers="charentes_alliance_extranet_username, password"/>
       <item name="est_elevage" nature="animal_farming" url="http://www.estelevage.com/" approach="human" identifiers="synel_username, password"/>
+      <item name="groq" nature="administering" url="https://groq.com/" approach="rest" identifiers="groq_api_key"/>
       <item name="idele" nature="administering" url="http://zoe.cmre.fr/wsannuaire/WsAnnuaire?wsdl" approach="human" identifiers="idele_login, idele_password"/>
       <item name="lilco" nature="animal_farming" url="http://www.lilco-s.com/" approach="human" identifiers="lilco_labratory_code, password"/>
+      <item name="mistral" nature="administering" url="https://mistral.ai/fr/" approach="rest" identifiers="mistral_api_key"/>
       <item name="msa" nature="administering" url="http://www.msa.fr/lfr/espace-prive" approach="human" identifiers="msa_username, password"/>
       <item name="openweathermap" nature="administering" url="api.openweathermap.org" approach="rest" identifiers="openweathermap_api_key"/>
       <item name="selso" nature="animal_farming" url="http://www.selso.net/" approach="human" identifiers="synel_username, password"/>
@@ -10451,6 +10455,8 @@
       <item name="acer_saccharum" parent="acer" itis_tsn="28731"/>
       <item name="acer_spicatum" parent="acer" itis_tsn="28758"/>
       <item name="acer_tataricum" parent="acer" itis_tsn="182137"/>
+      <item name="achillea" parent="asteraceae"/>
+      <item name="achillea_millefolium" parent="achillea"/>
       <item name="acipenser" parent="acipenseridae" itis_tsn="161065"/>
       <item name="acipenser_baerii" parent="acipenser" itis_tsn="161066"/>
       <item name="acipenser_sturio" parent="acipenser" itis_tsn="161072"/>
@@ -10551,6 +10557,7 @@
       <item name="argania" parent="sapotaceae"/>
       <item name="argania_spinosa" parent="argania"/>
       <item name="artemisia" parent="asteraceae" itis_tsn="35431"/>
+      <item name="artemisia_argyi" parent="artemisia"/>
       <item name="artemisia_dracunculus" parent="artemisia" itis_tsn="35462"/>
       <item name="artocarpus" parent="moraceae" itis_tsn="19071"/>
       <item name="artocarpus_altilis" parent="artocarpus" itis_tsn="184181"/>
@@ -10576,6 +10583,7 @@
       <item name="bellis_perennis" parent="bellis" itis_tsn="36826"/>
       <item name="berberidaceae" parent="plant" itis_tsn="18811"/>
       <item name="berberis" parent="berberidaceae" itis_tsn="18814"/>
+      <item name="berberis_vulgaris" parent="berberis"/>
       <item name="berberis_x_ottawensis" parent="berberis" itis_tsn="500992"/>
       <item name="beta" parent="amaranthaceae" itis_tsn="20680"/>
       <item name="beta_vulgaris" parent="beta" itis_tsn="20680"/>
@@ -10724,6 +10732,7 @@
       <item name="capra_hircus_pyreneenne" parent="capra_hircus"/>
       <item name="capra_hircus_rove" parent="capra_hircus"/>
       <item name="capra_hircus_saanen" parent="capra_hircus"/>
+      <item name="caprifoliaceae" parent="plant"/>
       <item name="capsicum" parent="solanaceae" itis_tsn="30491"/>
       <item name="capsicum_annuum" parent="capsicum" itis_tsn="30492"/>
       <item name="capsicum_baccatum" parent="capsicum" itis_tsn="510075"/>
@@ -10830,6 +10839,7 @@
       <item name="crassostrea_ariakensis" parent="crassostrea" itis_tsn="693930"/>
       <item name="crassostrea_gigas" parent="crassostrea" itis_tsn="79868"/>
       <item name="crassostrea_virginica" parent="crassostrea" itis_tsn="79872"/>
+      <item name="crassulaceae" parent="plant"/>
       <item name="crataegus" parent="rosaceae" itis_tsn="24539"/>
       <item name="crataegus_monogyna" parent="crataegus" itis_tsn="24586"/>
       <item name="crocus" parent="iridaceae" itis_tsn="43285"/>
@@ -10852,6 +10862,7 @@
       <item name="cucurbitaceae" parent="plant" itis_tsn="22337"/>
       <item name="cultivable_zone" parent="zone"/>
       <item name="cuminum" parent="apiaceae" itis_tsn="500226"/>
+      <item name="cupressaceae" parent="plant"/>
       <item name="curculio_nucum" parent="insecta"/>
       <item name="curcuma" parent="zingiberaceae" itis_tsn="42393"/>
       <item name="curcuma_longa" parent="curcuma" itis_tsn="506512"/>
@@ -10948,6 +10959,8 @@
       <item name="eruca_sativa" parent="eruca" itis_tsn="23124"/>
       <item name="eruca_vesicaria" parent="eruca" itis_tsn="502429"/>
       <item name="erysiphaceae" parent="fungus" itis_tsn="194121"/>
+      <item name="eschscholzia" parent="papaveraceae"/>
+      <item name="eschscholzia_californica" parent="eschscholzia"/>
       <item name="eucalyptus" parent="myrtaceae" itis_tsn="27187"/>
       <item name="euphorbiaceae" parent="plant" itis_tsn="28031"/>
       <item name="euterpe" parent="arecaceae" itis_tsn="500808"/>
@@ -11032,9 +11045,13 @@
       <item name="humulus" parent="cannabaceae" itis_tsn="19159"/>
       <item name="humulus_lupulus" parent="humulus" itis_tsn="19160"/>
       <item name="hydrangeaceae" parent="plant" itis_tsn="24093"/>
+      <item name="hylotelephium" parent="crassulaceae"/>
+      <item name="hylotelephium_telephium" parent="hylotelephium"/>
       <item name="hymenochaetaceae" parent="fungus" itis_tsn="0"/>
       <item name="hypericaceae" parent="plant" itis_tsn="822429"/>
       <item name="hypericum" parent="hypericaceae" itis_tsn="21416"/>
+      <item name="hyssopus" parent="lamiaceae"/>
+      <item name="hyssopus_officinalis" parent="hyssopus"/>
       <item name="immatter" parent="product"/>
       <item name="insecta" parent="animal" itis_tsn="99208"/>
       <item name="ipomoea" parent="convolvulaceae" itis_tsn="30758"/>
@@ -11046,6 +11063,8 @@
       <item name="juglans" parent="juglandaceae" itis_tsn="19248"/>
       <item name="juglans_regia" parent="juglans" itis_tsn="503244"/>
       <item name="juice" parent="preparation" derivative_of="fruit"/>
+      <item name="juniperus" parent="cupressaceae"/>
+      <item name="juniperus_communis" parent="juniperus"/>
       <item name="koelreuteria" parent="sapindaceae" itis_tsn="28685"/>
       <item name="koelreuteria_bipinnata" parent="koelreuteria" itis_tsn="506080"/>
       <item name="koelreuteria_elegans" parent="koelreuteria" itis_tsn="503285"/>
@@ -11088,9 +11107,15 @@
       <item name="lolium_hybridum" parent="lolium" itis_tsn="783684"/>
       <item name="lolium_multiflorum" parent="lolium" itis_tsn="40892"/>
       <item name="lolium_perenne" parent="lolium" itis_tsn="40893"/>
+      <item name="lonicera" parent="caprifoliaceae"/>
+      <item name="lonicera_nigra" parent="lonicera"/>
+      <item name="lonicera_xylosteum" parent="lonicera"/>
       <item name="lotus" parent="fabaceae" itis_tsn="26361"/>
       <item name="lotus_corniculatus" parent="lotus" itis_tsn="26362"/>
       <item name="lupinus" parent="fabaceae" itis_tsn="25916"/>
+      <item name="lycium" parent="solanaceae"/>
+      <item name="lycium_barbarum" parent="lycium"/>
+      <item name="lycium_chinense" parent="lycium"/>
       <item name="malus" parent="rosaceae" itis_tsn="25254"/>
       <item name="malus_domestica" parent="malus" itis_tsn="25254"/>
       <item name="malus_pumila_a_cotes" parent="malus_domestica" itis_tsn="25262"/>
@@ -11370,6 +11395,9 @@
       <item name="melissa_officinalis" parent="melissa"/>
       <item name="melon" parent="fruit" derivative_of="cucumis"/>
       <item name="mentha" parent="lamiaceae" itis_tsn="32264"/>
+      <item name="mentha_piperita" parent="mentha"/>
+      <item name="mespilus" parent="rosaceae"/>
+      <item name="mespilus_germanica" parent="mespilus"/>
       <item name="microcitrus" parent="rutaceae" itis_tsn="500747"/>
       <item name="milk" parent="raw_matter" derivative_of="mammalia"/>
       <item name="miscanthus" parent="poaceae" itis_tsn="41870"/>
@@ -11627,6 +11655,7 @@
       <item name="robinia_pseudoacacia" parent="robinia" itis_tsn="504804"/>
       <item name="robinia_viscosa" parent="robinia" itis_tsn="26198"/>
       <item name="rosa" parent="rosaceae" itis_tsn="24807"/>
+      <item name="rosa_canina" parent="rosa"/>
       <item name="rosa_centifolia" parent="rosa" itis_tsn="836519"/>
       <item name="rosa_dades" parent="rosa" itis_tsn="0"/>
       <item name="rosa_gallica" parent="rosa" itis_tsn="24827"/>
@@ -11655,6 +11684,7 @@
       <item name="salmonidae" parent="actinopterygii" itis_tsn="161931"/>
       <item name="salt" parent="raw_matter"/>
       <item name="salvia" parent="lamiaceae" itis_tsn="32680"/>
+      <item name="salvia_officinalis" parent="salvia"/>
       <item name="salvia_rosmarinus" parent="salvia" itis_tsn="32676"/>
       <item name="sambucus" parent="adoxaceae" itis_tsn="35315"/>
       <item name="sambucus_nigra" parent="sambucus" itis_tsn="35324"/>
@@ -11688,6 +11718,8 @@
       <item name="solanum_quitoense" parent="solanum" itis_tsn="30475"/>
       <item name="solanum_torvum" parent="solanum" itis_tsn="30460"/>
       <item name="solanum_tuberosum" parent="solanum" itis_tsn="505272"/>
+      <item name="sorbus" parent="rosaceae"/>
+      <item name="sorbus_domestica" parent="sorbus"/>
       <item name="sorghum" parent="poaceae" itis_tsn="42106"/>
       <item name="spinacia" parent="amaranthaceae" itis_tsn="20708"/>
       <item name="spinacia_oleracea" parent="spinacia" itis_tsn="20709"/>
@@ -11745,11 +11777,13 @@
       <item name="theobroma_cacao" parent="theobroma" itis_tsn="505487"/>
       <item name="theobroma_grandiflorum" parent="theobroma" itis_tsn="506108"/>
       <item name="thymus" parent="lamiaceae" itis_tsn="32820"/>
+      <item name="thymus_vulgaris" parent="thymus"/>
       <item name="tieghemella" parent="sapotaceae"/>
       <item name="tieghemella_heckelii" parent="tieghemella"/>
       <item name="tilia" parent="malvaceae" itis_tsn="21535"/>
       <item name="tilia_americana" parent="tilia" itis_tsn="21536"/>
       <item name="tilia_cordata" parent="tilia" itis_tsn="505507"/>
+      <item name="tilia_platyphyllos" parent="tilia"/>
       <item name="tractor" parent="motorized_vehicle"/>
       <item name="tragopogon" parent="asteraceae" itis_tsn="38563"/>
       <item name="tragopogon_porrifolius" parent="tragopogon"/>
@@ -11774,6 +11808,7 @@
       <item name="uncinula" parent="erysiphaceae" itis_tsn="194154"/>
       <item name="uncinula_necator" parent="uncinula" itis_tsn="194154"/>
       <item name="urtica" parent="urticaceae" itis_tsn="19151"/>
+      <item name="urtica_dioica" parent="urtica"/>
       <item name="urticaceae" parent="plant" itis_tsn="19119"/>
       <item name="vaccinium" parent="ericaceae"/>
       <item name="valeriana" parent="valerianaceae" itis_tsn="35350"/>
