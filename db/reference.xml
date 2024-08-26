@@ -1,5 +1,5 @@
 <?xml version="1.0"?>
-<nomenclatures xmlns="http://www.ekylibre.org/XML/2013/nomenclatures" version="20240702141242">
+<nomenclatures xmlns="http://www.ekylibre.org/XML/2013/nomenclatures" version="20240826141242">
   <nomenclature name="abilities" translateable="true">
     <properties>
       <property name="parameters" type="choice_list" choices="variety, issue_nature"/>
@@ -11565,6 +11565,10 @@
       <item name="phasianus_colchicus" parent="phasianus" itis_tsn="175905"/>
       <item name="philadelphus" parent="hydrangeaceae" itis_tsn="24418"/>
       <item name="phleum" parent="poaceae" itis_tsn="41061"/>
+      <item name="phyllostachys" parent="poaceae"/>
+      <item name="phyllostachys_aurea" parent="phyllostachys"/>
+      <item name="phyllostachys_aureosulcata" parent="phyllostachys"/>
+      <item name="phyllostachys_bissetii" parent="phyllostachys"/>
       <item name="phytoptus_avellanae" parent="insecta"/>
       <item name="pimpinella" parent="apiaceae" itis_tsn="29821"/>
       <item name="pimpinella_anisum" parent="pimpinella" itis_tsn="29822"/>
