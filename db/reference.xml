@@ -1,5 +1,5 @@
 <?xml version="1.0"?>
-<nomenclatures xmlns="http://www.ekylibre.org/XML/2013/nomenclatures" version="20250220100001">
+<nomenclatures xmlns="http://www.ekylibre.org/XML/2013/nomenclatures" version="20250220135801">
   <nomenclature name="abilities" translateable="true">
     <properties>
       <property name="parameters" type="choice_list" choices="variety, issue_nature"/>
@@ -2311,6 +2311,7 @@
       <item name="atmospheric_pressure" datatype="measure" unit="hectopascal" sampling_temporal_mode="instant"/>
       <item name="available_water_capacity_per_area" datatype="measure" unit="liter_per_square_meter"/>
       <item name="average_atmospheric_pressure" datatype="measure" unit="hectopascal" sampling_temporal_mode="period"/>
+      <item name="average_ndvi_index" datatype="decimal" sampling_temporal_mode="instant"/>
       <item name="average_rainfall" datatype="measure" unit="millimeter_per_hour" sampling_temporal_mode="period"/>
       <item name="average_relative_humidity" datatype="measure" unit="percent" sampling_temporal_mode="period"/>
       <item name="average_solar_irradiance" datatype="measure" unit="watt_per_square_meter" sampling_temporal_mode="period"/>
@@ -2405,6 +2406,7 @@
       <item name="mass_head_density" datatype="measure" unit="kilogram_per_head"/>
       <item name="mass_volume_density" datatype="measure" unit="kilogram_per_liter"/>
       <item name="maximal_atmospheric_pressure" datatype="measure" unit="hectopascal" sampling_temporal_mode="period"/>
+      <item name="maximal_ndvi_index" datatype="decimal" sampling_temporal_mode="instant"/>
       <item name="maximal_rainfall" datatype="measure" unit="millimeter_per_hour" sampling_temporal_mode="period"/>
       <item name="maximal_relative_humidity" datatype="measure" unit="percent" sampling_temporal_mode="period"/>
       <item name="maximal_solar_irradiance" datatype="measure" unit="watt_per_square_meter" sampling_temporal_mode="period"/>
@@ -2414,6 +2416,7 @@
       <item name="maximal_temperature" datatype="measure" unit="celsius" sampling_temporal_mode="period"/>
       <item name="maximal_wind_speed" datatype="measure" unit="kilometer_per_hour" sampling_temporal_mode="period"/>
       <item name="meat_withdrawal_period" datatype="measure" unit="day"/>
+      <item name="median_ndvi_index" datatype="decimal" sampling_temporal_mode="instant"/>
       <item name="members_count" datatype="integer" probe="true"/>
       <item name="members_livestock_unit" datatype="decimal" probe="true"/>
       <item name="members_population" datatype="decimal" probe="true"/>
@@ -2421,6 +2424,7 @@
       <item name="milk_withdrawal_period" datatype="measure" unit="day"/>
       <item name="milker_clusters_number" datatype="integer"/>
       <item name="minimal_atmospheric_pressure" datatype="measure" unit="hectopascal" sampling_temporal_mode="period"/>
+      <item name="minimal_ndvi_index" datatype="decimal" sampling_temporal_mode="instant"/>
       <item name="minimal_relative_humidity" datatype="measure" unit="percent" sampling_temporal_mode="period"/>
       <item name="minimal_solar_irradiance" datatype="measure" unit="watt_per_square_meter" sampling_temporal_mode="period"/>
       <item name="minimal_temperature" datatype="measure" unit="celsius" sampling_temporal_mode="period"/>
@@ -2478,9 +2482,12 @@
       <item name="sex" datatype="choice" choices="sexes"/>
       <item name="shape" datatype="multi_polygon" related_to="whole" individual_identifier="true"/>
       <item name="sodium_concentration" datatype="measure" unit="mass_percent"/>
+      <item name="soil_10cm_depth_surface_temperature" datatype="measure" unit="celsius" sampling_temporal_mode="instant"/>
       <item name="soil_cultural_state" datatype="choice" choices="soil_cultural_states"/>
       <item name="soil_depth" datatype="measure" unit="centimeter"/>
+      <item name="soil_moisture" datatype="measure" unit="percent" sampling_temporal_mode="instant"/>
       <item name="soil_nature" datatype="choice" choices="soil_natures"/>
+      <item name="soil_surface_temperature" datatype="measure" unit="celsius" sampling_temporal_mode="instant"/>
       <item name="solar_irradiance" datatype="measure" unit="watt_per_square_meter" sampling_temporal_mode="instant"/>
       <item name="somatic_cell_concentration" datatype="measure" unit="thousand_per_milliliter"/>
       <item name="spans_count" datatype="integer"/>
