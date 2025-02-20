@@ -1,5 +1,5 @@
 <?xml version="1.0"?>
-<nomenclatures xmlns="http://www.ekylibre.org/XML/2013/nomenclatures" version="20240826141242">
+<nomenclatures xmlns="http://www.ekylibre.org/XML/2013/nomenclatures" version="20250220100001">
   <nomenclature name="abilities" translateable="true">
     <properties>
       <property name="parameters" type="choice_list" choices="variety, issue_nature"/>
@@ -2261,6 +2261,7 @@
       <property name="password" type="boolean"/>
     </properties>
     <items>
+      <item name="agromonitoring_api_key"/>
       <item name="cartodb_api_key"/>
       <item name="cartodb_login"/>
       <item name="cartodb_subdomain"/>
@@ -2805,6 +2806,7 @@
       <property name="url" type="string"/>
     </properties>
     <items>
+      <item name="agromonitoring" nature="plant_farming" url="https://agromonitoring.com/" approach="rest" identifiers="agromonitoring_api_key"/>
       <item name="cartodb" nature="administering" url="https://cartodb.com" approach="human" identifiers="cartodb_login, password"/>
       <item name="charentes_alliance_extranet" nature="administering" url="http://www.charentes-alliance.fr/HP/HomePage.aspx" approach="human" identifiers="charentes_alliance_extranet_username, password"/>
       <item name="est_elevage" nature="animal_farming" url="http://www.estelevage.com/" approach="human" identifiers="synel_username, password"/>

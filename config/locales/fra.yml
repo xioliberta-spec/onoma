@@ -2270,6 +2270,7 @@ fra:
       name: "Types de guides"
     identifier_natures:
       items:
+        agromonitoring_api_key: "Clef API Agromonitoring"
         cartodb_api_key: "Clé API CartoDB"
         cartodb_login: "Login CartoDB"
         cartodb_subdomain: "Sous-domaine CartoDB"
@@ -2838,6 +2839,7 @@ fra:
           rest: "REST"
           soap: "SOAP"
       items:
+        agromonitoring: "Agromonitoring"
         cartodb: "CartoDB"
         charentes_alliance_extranet: "Extranet Charentes Alliance"
         est_elevage: "Est Élevage"
