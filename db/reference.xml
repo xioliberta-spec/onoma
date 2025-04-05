@@ -1,5 +1,5 @@
 <?xml version="1.0"?>
-<nomenclatures xmlns="http://www.ekylibre.org/XML/2013/nomenclatures" version="20250220135801">
+<nomenclatures xmlns="http://www.ekylibre.org/XML/2013/nomenclatures" version="20250405145401">
   <nomenclature name="abilities" translateable="true">
     <properties>
       <property name="parameters" type="choice_list" choices="variety, issue_nature"/>
@@ -716,6 +716,7 @@
       <item name="administering" nature="auxiliary"/>
       <item name="animal_farming" support_variety="animal_group" cultivation_variety="animal"/>
       <item name="plant_farming" support_variety="land_parcel" cultivation_variety="plant"/>
+      <item name="plant_nursery"/>
       <item name="processing"/>
       <item name="service_delivering"/>
       <item name="tool_maintaining" nature="auxiliary" cultivation_variety="equipment" support_variety="equipment_fleet"/>
