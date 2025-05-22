@@ -1,5 +1,5 @@
 <?xml version="1.0"?>
-<nomenclatures xmlns="http://www.ekylibre.org/XML/2013/nomenclatures" version="20250522152901">
+<nomenclatures xmlns="http://www.ekylibre.org/XML/2013/nomenclatures" version="20250522154901">
   <nomenclature name="abilities" translateable="true">
     <properties>
       <property name="parameters" type="choice_list" choices="variety, issue_nature"/>
@@ -3397,6 +3397,7 @@
       <item name="back_arboricultural_hay_rake" nature="hay_rake" type="equipment"/>
       <item name="bale_collector" nature="bale_collector" unit_name="equipment" type="equipment"/>
       <item name="baler" nature="baler" frozen_indicators_values="" unit_name="equipment" type="equipment"/>
+      <item name="bamboo_seedling" nature="bamboo_seedling" derivative_of="phyllostachys" type="article" sub_type="seed_and_plant"/>
       <item name="bank_service" nature="bank_service" type="fee_and_service"/>
       <item name="barley_grain" nature="grain" derivative_of="hordeum" frozen_indicators_values="net_mass: 1.00ton" unit_name="ton" type="article"/>
       <item name="battery" nature="office_furniture" type="equipment"/>
